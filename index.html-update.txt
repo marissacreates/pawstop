@@ -1,0 +1,13 @@
+Apply these two exact text replacements in the existing root index.html (do not replace the rest of the file):
+
+1) Replace:
+Pilot map: 6 photo-documented stations, all with bag dispensers and waste bins. Current bag stock is unknown. Tap a station to see its photo.
+
+With:
+Pilot map: 13 photo-documented stations across West Hollywood. Tap a station to see its photo.
+
+2) Replace:
+ScoopSpot · Version 0.10.1
+
+With:
+ScoopSpot · Version 0.11.0
